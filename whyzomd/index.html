@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102d2c">
+  <meta name="description" content="Whyzomd MD is an independent game developer. Play Bubble Shooter on Google Play, learn about Buffalo Run, and find support and privacy information.">
+  <title>Whyzomd MD — Independent games</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <style>
+    :root{color-scheme:dark;--bg:#102d2c;--panel:#173a37;--ink:#f6f1df;--muted:#b6c9c0;--gold:#e3ba73;--line:rgba(225,234,220,.18);font-family:Arial,Helvetica,sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 94% 0%,#1a4640 0,transparent 53%),var(--bg);color:var(--ink);line-height:1.65}
+    a{color:inherit}a:focus-visible{outline:3px solid var(--gold);outline-offset:5px;border-radius:4px}
+    .shell{width:min(1120px,calc(100% - 48px));margin:auto}
+    header{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:28px 0;border-bottom:1px solid var(--line)}
+    .brand{display:flex;align-items:center;gap:14px;text-decoration:none;font-weight:700}.brand small{display:block;color:var(--muted);font-weight:400}
+    .mark{display:grid;place-items:center;width:52px;height:52px;border:1px solid var(--gold);border-radius:50%;color:var(--gold);letter-spacing:.08em}
+    nav{display:flex;gap:22px;flex-wrap:wrap}nav a{color:var(--muted);text-decoration:none}nav a:hover{color:var(--ink)}
+    .hero{padding:84px 0 64px;max-width:800px}.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;font-weight:700}
+    h1{font-family:Georgia,serif;font-size:clamp(2.7rem,7vw,5.4rem);line-height:1.02;margin:.2em 0}h1 em{color:var(--gold)}
+    .intro{font-size:1.18rem;color:var(--muted);max-width:680px}
+    .games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;padding:24px 0 72px}
+    article{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:32px}
+    article img{width:112px;height:112px;object-fit:cover;border-radius:24px;margin-bottom:20px}
+    h2{font-family:Georgia,serif;font-size:2.2rem;margin:.15em 0}.status{color:var(--gold);font-weight:700}.muted{color:var(--muted)}
+    .button{display:inline-block;margin-top:18px;padding:13px 20px;border-radius:999px;background:var(--gold);color:#102d2c;font-weight:700;text-decoration:none}
+    .links{display:flex;gap:18px;flex-wrap:wrap;margin-top:20px}.links a{color:var(--muted)}
+    .support{border-top:1px solid var(--line);padding:56px 0}.contact{font-size:1.2rem;color:var(--gold)}
+    footer{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted)}
+    @media(max-width:760px){.games{grid-template-columns:1fr}header{align-items:flex-start;flex-direction:column}.hero{padding-top:56px}}
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <a class="brand" href="./" aria-label="Whyzomd MD home"><span class="mark" aria-hidden="true">MD</span><span>Whyzomd MD<small>Independent games by Mahananda Reddy</small></span></a>
+      <nav aria-label="Main navigation"><a href="#games">Games</a><a href="#support">Support</a></nav>
+    </header>
+    <main>
+      <section class="hero">
+        <p class="eyebrow">Independent Android games</p>
+        <h1>Small escapes.<br><em>One more try.</em></h1>
+        <p class="intro">Whyzomd MD makes colourful, easy-to-pick-up games for a short break — and for the level you want to beat next.</p>
+      </section>
+      <section class="games" id="games" aria-label="Our games">
+        <article>
+          <p class="eyebrow">Now live</p>
+          <h2>Bubble Shooter</h2>
+          <p class="status">Android · Live on Google Play</p>
+          <p class="muted">Aim the cannon, match bubbles in eight colours, and work through chapters of 10 levels in a bright bubble-popping puzzle.</p>
+          <a class="button" href="https://play.google.com/store/apps/details?id=com.ykmahanand.bubbleshooter">Play on Google Play</a>
+          <div class="links"><a href="https://github.com/ykmahanandareddy-prog/bubblequest-privacy/blob/main/bubble-shooter-privacy-policy.md">Bubble Shooter privacy policy</a></div>
+        </article>
+        <article>
+          <img src="../buffalo-run-icon.png" width="112" height="112" alt="Buffalo Run app icon">
+          <p class="eyebrow">In development</p>
+          <h2>Buffalo Run</h2>
+          <p class="status">Android · Internal testing</p>
+          <p class="muted">A three-lane bison running adventure through farms, forests, caves, mountains and sandy shores, with calves to rescue along the way. Buffalo Run is not publicly available yet.</p>
+          <div class="links">
+            <a href="https://github.com/ykmahanandareddy-prog/bubblequest-privacy/blob/main/buffalo-run-privacy-policy.md">Buffalo Run privacy policy</a>
+            <a href="https://github.com/ykmahanandareddy-prog/bubblequest-privacy/blob/main/buffalo-run-terms.md">Terms</a>
+          </div>
+        </article>
+      </section>
+      <section class="support" id="support">
+        <p class="eyebrow">Support</p>
+        <h2>Need a hand?</h2>
+        <p class="muted">For a game question, feedback or a privacy request, contact us. For a bug, please include the game version and your device model.</p>
+        <a class="contact" href="mailto:whyzomd@gmail.com">whyzomd@gmail.com</a>
+      </section>
+    </main>
+    <footer>
+      <p>© 2026 Whyzomd MD · Mahananda Reddy</p>
+      <nav aria-label="Legal information"><a href="../app-ads.txt">app-ads.txt</a></nav>
+    </footer>
+  </div>
+</body>
+</html>
